@@ -161,6 +161,28 @@
     .soon-card{grid-template-columns:1fr; gap:8px; padding:20px 22px;}
   }
 
+
+  /* Product grid (two cards side by side) */
+  .product-grid{max-width:1040px; margin:40px auto 0; display:grid; grid-template-columns:1fr 1fr; gap:22px;}
+  .pcard{background:#FFFFFF; border:1px solid var(--sage); border-radius:6px; overflow:hidden; display:flex; flex-direction:column;}
+  .pcard-shot{display:flex; justify-content:center; align-items:flex-end; height:300px; padding:30px 30px 0; overflow:hidden; text-decoration:none;}
+  .pcard-shot.lh{background:#EEE8F3;}
+  .pcard-shot.fl{background:var(--pale); align-items:flex-start;}
+  .pcard-shot .phone{width:200px; transition:transform .2s ease;}
+  .pcard-shot .sheet{width:250px; display:block; border-radius:4px 4px 0 0; box-shadow:0 14px 34px rgba(10,64,38,.18); transition:transform .2s ease;}
+  .pcard-shot:hover .phone, .pcard-shot:hover .sheet{transform:translateY(-4px);}
+  .pcard-shot:focus-visible{outline:2px solid var(--amber); outline-offset:-3px;}
+  .pcard-copy{padding:26px 28px 28px; display:flex; flex-direction:column; gap:12px; flex:1; min-width:0;}
+  .pcard-copy > p{margin:0; font-size:15px; line-height:1.6; color:#3B4A41; text-wrap:pretty;}
+  .pcard .status{align-self:flex-start; font-family:"IBM Plex Mono",ui-monospace,monospace; font-size:10.5px !important; letter-spacing:.16em; text-transform:uppercase; padding:4px 10px; border-radius:999px; background:var(--stone); color:var(--lichen) !important;}
+  .pcard .status.live{background:var(--canopy); color:#FFFFFF !important;}
+  .pcard .ctas{margin-top:2px;}
+  .pcard .links-row{display:flex; flex-wrap:wrap; align-items:center; gap:16px; margin-top:auto !important; padding-top:6px;}
+  .watch{color:var(--canopy); font-weight:600; font-size:14.5px;}
+  .watch:focus-visible{outline:2px solid var(--amber); outline-offset:3px;}
+  .soon-card{max-width:1040px;}
+  @media (max-width:860px){ .product-grid{grid-template-columns:1fr; max-width:560px;} .soon-card{max-width:560px;} }
+
   .contact{
         background:var(--sapling); color:#FFFFFF; padding:42px 28px;
             display:flex; flex-direction:column; align-items:center; gap:12px;
@@ -264,7 +286,11 @@
             <span class="menu-panel">
               <a class="menu-item" href="little-helper.html">
                 <img src="assets/little-helper/app-icon.png" alt="">
-                <span><strong>Little Helper</strong><small>Parenting app. Coming soon.</small></span>
+                <span><strong>Little Helper</strong><small>Parenting app</small></span>
+              </a>
+              <a class="menu-item" href="flourish.html">
+                <img src="assets/flourish/flourish-icon.svg" alt="">
+                <span><strong>Flourish</strong><small>Dynamic Sight-Reading Drills. Coming soon.</small></span>
               </a>
               <span class="menu-soon">More products coming soon</span>
             </span>
@@ -307,36 +333,56 @@
 
       <section class="band stone" id="products">
         <div class="measure">
-          <p class="kicker">Our products</p>
-          <h2><a class="title-link" href="little-helper.html">Little Helper is coming soon.</a></h2>
+          <p class="kicker">What we've built</p>
+          <h2>Our Products</h2>
         </div>
-        <div class="product-card">
-          <a class="product-shot" href="little-helper.html" aria-label="Find out more about Little Helper">
-            <div class="phone"><img src="assets/little-helper/app-home.jpg" alt="The Little Helper home screen, showing six colourful tiles: Photo Playpen, Rise and Shine Clock, Noise Machine, Finger Paint, Story Time and Alphabet Painting."></div>
-          </a>
-          <div class="product-copy">
-            <a class="product-head" href="little-helper.html">
-              <img src="assets/little-helper/app-icon.png" alt="">
-              <div>
-                <h3>Little Helper</h3>
-                <span class="tag">Parenting app</span>
-              </div>
+        <div class="product-grid">
+          <article class="pcard">
+            <a class="pcard-shot lh" href="little-helper.html" aria-label="Find out more about Little Helper">
+              <div class="phone"><img src="assets/little-helper/app-home.jpg" alt="The Little Helper home screen, showing six colourful tiles: Photo Playpen, Rise and Shine Clock, Noise Machine, Finger Paint, Story Time and Alphabet Painting."></div>
             </a>
-            <p>Little Helper is our new parenting app. It supports parents by giving them all the essential tools they need in a single, affordable, easy-to-use app.</p>
-            <ul class="tools" aria-label="What's inside">
-              <li class="t1">Photo Playpen</li><li class="t2">Rise &amp; Shine Clock</li><li class="t3">Noise Machine</li>
-              <li class="t4">Finger Paint</li><li class="t5">Story Time</li><li class="t6">Alphabet Painting</li>
-            </ul>
-            <div class="ctas">
-              <a class="btn" href="little-helper.html">Find out more <span aria-hidden="true">→</span></a>
-              <span class="store-btn soon" aria-disabled="true"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><rect x="5" y="1.5" width="10" height="17" rx="2.2" fill="none" stroke="#FFFFFF" stroke-width="1.5"/><path d="M10 6v6m0 0-2.4-2.4M10 12l2.4-2.4" fill="none" stroke="#D89B2E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Coming soon to</small><b>Google Play</b></span></span>
+            <div class="pcard-copy">
+              <a class="product-head" href="little-helper.html">
+                <img src="assets/little-helper/app-icon.png" alt="">
+                <div>
+                  <h3>Little Helper</h3>
+                  <span class="tag">Parenting app</span>
+                </div>
+              </a>
+              <p class="status live">Out now</p>
+              <p>Little Helper is our new parenting app. It gives parents the everyday tools they need in one simple, affordable app.</p>
+              <div class="ctas">
+                <a class="store-btn" href="https://play.google.com/store/apps/details?id=com.coppicestudios.littlehelper" target="_blank" rel="noopener"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><path d="M4 2.6v14.8c0 .5.5.8.9.6L17 11c.5-.3.5-1 0-1.3L4.9 2c-.4-.2-.9.1-.9.6z" fill="none" stroke="#FFFFFF" stroke-width="1.5" stroke-linejoin="round"/><path d="M4.6 2.4 13 10.4 4.6 17.6" fill="none" stroke="#D89B2E" stroke-width="1.5" stroke-linejoin="round"/></svg><span><small>Out now on</small><b>Google Play</b></span></a>
+                <span class="store-btn soon" aria-disabled="true"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><rect x="5" y="1.5" width="10" height="17" rx="2.2" fill="none" stroke="#FFFFFF" stroke-width="1.5"/><path d="M10 6v6m0 0-2.4-2.4M10 12l2.4-2.4" fill="none" stroke="#D89B2E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Coming soon to the</small><b>App Store</b></span></span>
+              </div>
+              <p class="links-row"><a class="btn" href="little-helper.html">Find out more <span aria-hidden="true">→</span></a><a class="watch" href="https://www.youtube.com/shorts/1ZDgE1APL24" target="_blank" rel="noopener">Watch the video</a></p>
             </div>
-            <p class="store-note">Also coming soon to the App Store. <a href="little-helper.html#video">Watch the 70&#8209;second intro</a></p>
-          </div>
+          </article>
+          <article class="pcard">
+            <a class="pcard-shot fl" href="flourish.html" aria-label="Find out more about Flourish">
+              <img class="sheet" src="assets/flourish/sheet-music.svg" alt="Placeholder image of sheet music with dynamics markings.">
+            </a>
+            <div class="pcard-copy">
+              <a class="product-head" href="flourish.html">
+                <img src="assets/flourish/flourish-icon.svg" alt="">
+                <div>
+                  <h3>Flourish</h3>
+                  <span class="tag">Dynamic Sight-Reading Drills</span>
+                </div>
+              </a>
+              <p class="status">Coming soon</p>
+              <p>Flourish is our new musical app to help music students improve through intuitive and evolving dynamic drills.</p>
+              <div class="ctas">
+                <span class="store-btn soon" aria-disabled="true"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><rect x="5" y="1.5" width="10" height="17" rx="2.2" fill="none" stroke="#FFFFFF" stroke-width="1.5"/><path d="M10 6v6m0 0-2.4-2.4M10 12l2.4-2.4" fill="none" stroke="#D89B2E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Coming soon to</small><b>Google Play</b></span></span>
+                <span class="store-btn soon" aria-disabled="true"><svg width="20" height="20" viewBox="0 0 20 20" aria-hidden="true"><rect x="5" y="1.5" width="10" height="17" rx="2.2" fill="none" stroke="#FFFFFF" stroke-width="1.5"/><path d="M10 6v6m0 0-2.4-2.4M10 12l2.4-2.4" fill="none" stroke="#D89B2E" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg><span><small>Coming soon to the</small><b>App Store</b></span></span>
+              </div>
+              <p class="links-row"><a class="btn" href="flourish.html">Find out more <span aria-hidden="true">→</span></a></p>
+            </div>
+          </article>
         </div>
         <div class="soon-card">
           <p class="kicker">Coming soon</p>
-          <p>We have a number of new products on the way. We'll update this space with more information as this progresses.</p>
+          <p>More products coming soon. Keep watching this space.</p>
         </div>
       </section>
 
