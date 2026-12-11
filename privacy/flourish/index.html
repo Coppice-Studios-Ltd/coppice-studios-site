@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Flourish App Privacy Statement - Coppice Studios</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,600;9..144,700&family=Archivo:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap">
+<style>
+    :root{
+      --sapling:#3E825C;
+    --canopy:#1B5838;
+    --understorey:#0A4026;
+    --sage:#B5CFBE;
+          --pale:#E0ECE4;
+          --paper:#FBFAF7;
+          --stone:#F4F2ED;
+          --lichen:#75847B;
+    --ink:#12211A;
+    --amber:#D89B2E;
+      }
+  *{box-sizing:border-box;}
+  html,body{margin:0;padding:0;}
+  body{
+        background:var(--stone); color:var(--ink);
+    font-family:"Archivo","Helvetica Neue",Arial,sans-serif;
+    font-size:15px; line-height:1.55; -webkit-font-smoothing:antialiased;
+}
+  img{max-width:100%;}
+
+  .nav{
+    background:var(--understorey); color:#DCEAE1;
+        display:flex; align-items:center; justify-content:space-between;
+    gap:20px; padding:16px 28px;
+  }
+  .wordmark{display:flex; align-items:center; gap:10px; text-decoration:none;}
+  .wordmark svg{display:block;}
+  .wordmark span{
+        font-family:"Fraunces",Georgia,serif; font-weight:600; font-size:16.5px;
+    letter-spacing:-.005em; color:#FFFFFF;
+    }
+.nav .links{display:flex; gap:22px; font-size:15px; font-weight:600;}
+    .nav .links a{color:#B9D3C5; text-decoration:none;}
+      .nav .links a[aria-current]{color:#FFFFFF;}
+    .nav .links a:hover{color:#FFFFFF;}
+      .nav a:focus-visible{outline:2px solid var(--amber); outline-offset:3px;}
+
+  .intro{
+        background:var(--canopy); color:#EAF3EE; padding:64px 28px 60px;
+            text-align:center;
+  }
+  .intro .inner{max-width:660px; margin-inline:auto; display:flex; flex-direction:column; align-items:center; gap:20px;}
+  .intro h1{
+        font-family:"Fraunces",Georgia,serif; font-weight:600;
+    font-size:clamp(30px,5vw,46px); line-height:1.04; letter-spacing:-.022em;
+    margin:0; color:#FFFFFF; text-wrap:balance;
+    }
+  .intro .rule{width:64px; height:3px; background:var(--amber); border-radius:2px;}
+  .intro p{margin:0; font-size:16.5px; line-height:1.6; color:#C6DCD0; text-wrap:pretty;}
+
+  .band{padding:66px 28px;}
+  .band.paper{background:var(--paper);}
+  .band.pale{background:var(--pale);}
+  .measure{max-width:62ch; margin-inline:auto; text-align:center;}
+  .kicker{
+        font-family:"IBM Plex Mono",ui-monospace,monospace; font-size:10.5px;
+    letter-spacing:.18em; text-transform:uppercase; color:var(--sapling); margin:0 0 14px;
+}
+  h2{
+        font-family:"Fraunces",Georgia,serif; font-weight:600;
+    font-size:clamp(24px,3.6vw,34px); line-height:1.1; letter-spacing:-.018em;
+    margin:0; color:var(--canopy); text-wrap:balance;
+}
+  .foot{
+        background:var(--understorey); color:#8FAE9D; padding:26px 28px;
+    display:flex; flex-wrap:wrap; gap:8px 26px; justify-content:space-between;
+    font-size:12px;
+  }
+  .foot .legal{display:flex; flex-wrap:wrap; gap:6px 18px;}
+  .foot-col{display:flex; flex-direction:column; gap:6px;}
+  .foot-right{align-items:flex-end; text-align:right;}
+  .foot-label{font-family:"IBM Plex Mono",ui-monospace,monospace; font-size:10px; letter-spacing:.18em; text-transform:uppercase; color:#B9D3C5;}
+  .foot a{color:#DCEAE1; text-decoration:none; border-bottom:1px solid rgba(220,234,225,.35); padding-bottom:1px;}
+  .foot a:hover{color:#FFFFFF; border-bottom-color:#FFFFFF;}
+  .foot a:focus-visible{outline:2px solid var(--amber); outline-offset:3px;}
+  @media (max-width:640px){ .foot-right{align-items:flex-start; text-align:left;} }
+
+  .crumb{font-family:"IBM Plex Mono",ui-monospace,monospace; font-size:11px; letter-spacing:.14em; text-transform:uppercase; margin:0;}
+  .crumb a{color:#B9D3C5; text-decoration:none;}
+  .crumb a:hover{color:#FFFFFF;}
+  .intro .meta{font-family:"IBM Plex Mono",ui-monospace,monospace; font-size:12px; letter-spacing:.06em; color:#B9D3C5;}
+  .btn{display:inline-flex; align-items:center; gap:8px; background:var(--amber); color:var(--understorey); font-weight:600; font-size:14.5px; text-decoration:none; padding:11px 20px; border-radius:4px;}
+  .btn:hover{background:#E6AC44;}
+  .btn:focus-visible, .card:focus-visible{outline:2px solid var(--amber); outline-offset:3px;}
+  .list{max-width:720px; margin-inline:auto; display:flex; flex-direction:column; gap:14px;}
+  .card{display:flex; justify-content:space-between; align-items:center; gap:18px; background:var(--paper); border:1px solid var(--sage); border-radius:4px; padding:22px 24px; text-decoration:none; color:inherit;}
+  .card:hover{border-color:var(--sapling);}
+  .card h3{font-family:"Fraunces",Georgia,serif; font-weight:600; font-size:19px; margin:0 0 4px; color:var(--canopy);}
+  .card p{margin:0; font-size:13.5px; color:#4A5A50;}
+  .card .go{font-family:"IBM Plex Mono",ui-monospace,monospace; font-size:12px; color:var(--sapling); white-space:nowrap;}
+  .doc{max-width:68ch; margin-inline:auto; background:var(--paper); border:1px solid var(--sage); border-radius:4px; padding:44px 48px;}
+  .doc h2{font-size:22px; margin:34px 0 10px;}
+  .doc h2:first-child{margin-top:0;}
+  .doc p, .doc li{font-size:15px; line-height:1.65; color:#2E3B33;}
+  .doc p{margin:0 0 12px;}
+  .doc ul{margin:0 0 12px; padding-left:20px;}
+  .doc li{margin-bottom:6px;}
+  .doc a{color:var(--canopy);}
+  .doc .small{font-size:12.5px; color:var(--lichen); border-top:1px solid var(--pale); padding-top:18px; margin-top:34px;}
+  @media (max-width:640px){ .doc{padding:28px 22px;} .card{flex-direction:column; align-items:flex-start;} }
+
+  @media (max-width:520px){ .nav{padding:14px 18px;} .nav .links{gap:16px;} .foot{padding:22px 18px;} .band{padding:44px 16px;} }
+
+  /* Our Products dropdown */
+  .nav .links{align-items:center;}
+  .has-menu{position:relative; display:inline-flex;}
+  .menu-btn{
+    font:inherit; font-weight:600; letter-spacing:inherit; color:#B9D3C5;
+    background:none; border:0; padding:0; cursor:pointer;
+    display:inline-flex; align-items:center; gap:0; white-space:nowrap;
+  }
+  .menu-btn svg{margin-left:5px;}
+  .menu-btn:hover, .has-menu.open .menu-btn, .menu-btn[data-current]{color:#FFFFFF;}
+  .menu-btn:focus-visible{outline:2px solid var(--amber); outline-offset:3px;}
+  .menu-btn svg{transition:transform .15s ease;}
+  .has-menu.open .menu-btn svg{transform:rotate(180deg);}
+  .menu{position:absolute; top:100%; right:-72px; padding-top:14px; z-index:20; display:none;}
+  .has-menu.open .menu{display:block;}
+  @media (hover:hover){ .has-menu:hover .menu{display:block;} .has-menu:hover .menu-btn svg{transform:rotate(180deg);} }
+  .menu-panel{
+    width:272px; background:var(--paper); border-radius:10px; padding:8px;
+    box-shadow:0 14px 34px rgba(10,64,38,.22), 0 2px 6px rgba(10,64,38,.12);
+    display:flex; flex-direction:column; gap:2px;
+  }
+  .nav .links .menu-item{
+    display:flex; align-items:center; gap:12px; padding:10px; border-radius:7px;
+    color:var(--ink); text-decoration:none; font-weight:400;
+  }
+  .nav .links .menu-item:hover{background:var(--pale); color:var(--ink);}
+  .nav .links .menu-item[aria-current]{background:var(--pale); color:var(--ink);}
+  .menu-item img{width:40px; height:40px; border-radius:10px; flex:none; display:block;}
+  .menu-item strong{display:block; font-family:"Fraunces",Georgia,serif; font-weight:600; font-size:15.5px; color:var(--canopy); line-height:1.2;}
+  .menu-item small{display:block; font-size:12.5px; color:var(--lichen); line-height:1.35; margin-top:2px;}
+  .menu-soon{
+    margin:4px 0 0; padding:10px 10px 6px; border-top:1px solid var(--pale);
+    font-family:"IBM Plex Mono",ui-monospace,monospace; font-size:10px; letter-spacing:.16em;
+    text-transform:uppercase; color:var(--lichen); font-weight:400;
+  }
+    @media (max-width:440px){ .nav .links .long{display:none;} .nav{padding:14px 16px;} .nav .links{gap:14px; font-size:14.5px;} .wordmark{gap:8px;} .wordmark span{font-size:15px; white-space:nowrap;} }
+</style>
+</head>
+<body>
+
+    <nav class="nav">
+      <a class="wordmark" href="/">
+        <svg width="22" height="22" viewBox="0 0 22 22" aria-hidden="true">
+          <path d="M11 20 V13" stroke="#7FC3A0" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+          <path d="M11 14 C11 9, 6 8, 5 3" stroke="#D89B2E" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+          <path d="M11 14 C11 8, 13 6, 12 2" stroke="#7FC3A0" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+          <path d="M11 14 C11 9, 16 8, 18 4" stroke="#7FC3A0" stroke-width="1.6" fill="none" stroke-linecap="round"/>
+        </svg>
+        <span>Coppice Studios</span>
+      </a>
+      <span class="links">
+        <a href="/">Home</a>
+        <span class="has-menu">
+          <button type="button" class="menu-btn" aria-expanded="false" aria-controls="products-menu"><span class="long">Our&nbsp;</span>Products<svg width="10" height="10" viewBox="0 0 10 10" aria-hidden="true"><path d="M2 3.5 L5 6.5 L8 3.5" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+          <span class="menu" id="products-menu">
+            <span class="menu-panel">
+              <a class="menu-item" href="/little-helper.html">
+                <img src="/assets/little-helper/app-icon.png" alt="">
+                <span><strong>Little Helper</strong><small>Parenting app</small></span>
+              </a>
+              <a class="menu-item" href="/flourish.html">
+                <img src="/assets/flourish/flourish-icon.svg" alt="">
+                <span><strong>Flourish</strong><small>Dynamic Sight-Reading Drills. Coming soon.</small></span>
+              </a>
+              <span class="menu-soon">More products coming soon</span>
+            </span>
+          </span>
+        </span>
+        <a href="/about.html">About</a>
+      </span>
+    </nav>
+
+    <header class="intro">
+      <div class="inner">
+        <p class="crumb"><a href="/privacy/">← Privacy Statements</a></p>
+        <h1>Flourish App Privacy Statement</h1>
+        <span class="rule"></span>
+        <p class="meta">Coppice Studios · Last updated 11 December 2026</p>
+        <a class="btn" href="/privacy/flourish/flourish-privacy-statement.pdf" download>Download PDF</a>
+      </div>
+    </header>
+
+    <section class="band pale">
+      <article class="doc">
+        <h2>Who we are</h2>
+        <p>Coppice Studios Ltd makes the Flourish app. Contact us at <a href="mailto:admin@coppicestudios.com">admin@coppicestudios.com</a>.</p>
+
+        <h2>The short version</h2>
+        <p>In the app, your practice history, drills and settings stay on your phone. We never see them. We don't show adverts and we never sell your data.</p>
+
+        <h2>What we receive</h2>
+        <p>Only what's needed to check whether you've bought Flourish Premium, which is a one-time purchase. We use a service called RevenueCat to handle this, on every copy of the app. It receives:</p>
+        <ul>
+          <li>a random ID for your copy of the app (not your name or email)</li>
+          <li>your purchase details and whether you've bought Premium</li>
+          <li>your app store country and basic device details (e.g. phone model, app version)</li>
+        </ul>
+        <p>Payments are handled by Apple or Google. We never see your name, email or card details.</p>
+        <p>RevenueCat, Inc. acts as our data processor. It stores this data in the United States on Amazon Web Services, under the data transfer terms in its data processing agreement.</p>
+        <p>The app also downloads fonts from servers run by Google. As with any download, those servers can see your device's internet address. We don't add anything about you to these requests.</p>
+
+        <h2>Why we use it</h2>
+        <ul>
+          <li>If you've bought Premium, we use this data to provide what you paid for.</li>
+          <li>If you haven't, we use it to check whether Premium should be unlocked. This is in our legitimate interest in running the app.</li>
+          <li>We keep some purchase records because UK tax law requires it.</li>
+        </ul>
+
+        <h2>What we don't do</h2>
+        <ul>
+          <li>No analytics, crash reporting or advertising tools in the app</li>
+          <li>No accounts or sign-in</li>
+          <li>No location, camera, photos or contacts access</li>
+          <li>The app only asks for microphone access so it can hear the notes you play. The sound is checked on your phone as you play and is never saved or uploaded.</li>
+        </ul>
+
+        <h2>Our website</h2>
+        <p>coppicestudios.com has no contact form, analytics or advertising tools. If you email us, we use your message and email address only to reply to you.</p>
+        <p>Our pages load fonts from Google, which can see your device's internet address. Videos on our website load from YouTube only when you press play, and YouTube's own privacy terms then apply.</p>
+
+        <h2>How long we keep it</h2>
+        <p>RevenueCat's records are kept for as long as Flourish is available, so your purchase keeps working. Purchase records may be kept for up to six years after that for UK tax purposes. Emails are kept only as long as needed to deal with your enquiry. Everything on your device is deleted when you delete the app.</p>
+
+        <h2>Your rights</h2>
+        <p>Under UK data protection law you can ask to see, correct or delete your data. Email <a href="mailto:admin@coppicestudios.com">admin@coppicestudios.com</a>. The app holds no name or email to find you by, so if you've bought Premium, please include the order number from your Apple or Google receipt. If you haven't bought Premium, we have no way to tell which record is yours, so we may not be able to act on your request.</p>
+        <p>Apple and Google keep their own records of your purchase, and their own privacy terms apply to those.</p>
+        <p>You can also complain to the Information Commissioner's Office at <a href="https://ico.org.uk" rel="noopener">ico.org.uk</a>.</p>
+
+        <h2>Changes</h2>
+        <p>If this statement changes, we'll update this page and the date at the top.</p>
+
+        <p class="small">Coppice Studios Ltd. Registered in England and Wales, company number 17376647. Registered office: Unit 5 Avenue Business Park, Brockley Road, Elsworth, Cambridge, CB23 4EY, United Kingdom.</p>
+      </article>
+    </section>
+
+    <footer class="foot">
+        <div class="foot-col">
+          <span class="foot-label">Registered details</span>
+          <span>© 2026 Coppice Studios Ltd</span>
+          <span class="legal">
+            <span>Registered in England and Wales</span>
+            <span>Company no. 17376647</span>
+            <span>Unit 5 Avenue Business Park, Brockley Road, Elsworth, Cambridge CB23 4EY</span>
+          </span>
+        </div>
+        <div class="foot-col foot-right">
+          <span class="foot-label">Contact</span>
+          <a href="mailto:hello@coppicestudios.com">hello@coppicestudios.com</a>
+          <a href="/privacy/">Privacy Statement</a>
+        </div>
+      </footer>
+
+
+<script>
+(function(){
+  var dd=document.querySelector('.has-menu'); if(!dd) return;
+  var btn=dd.querySelector('.menu-btn');
+  function set(o){dd.classList.toggle('open',o); btn.setAttribute('aria-expanded',o?'true':'false');}
+  btn.addEventListener('click',function(e){e.stopPropagation(); set(!dd.classList.contains('open'));});
+  document.addEventListener('click',function(e){ if(!dd.contains(e.target)) set(false); });
+  document.addEventListener('keydown',function(e){ if(e.key==='Escape' && dd.classList.contains('open')){ set(false); btn.focus(); } });
+})();
+</script>
+</body>
+</html>
